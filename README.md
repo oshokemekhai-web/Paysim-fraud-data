@@ -511,8 +511,7 @@ IF(labbelled_transactions[trans_type] IN {"TRANSFER", "CASH_OUT"}
 ```
 ├── README.md
 ├── sql/
-│   ├── fraud_analysis.sql          # all queries, Parts 0–3
-│   └── create_view_labbelled_transactions.sql
+│    └──fraud_analysis.sql          # all queries, Parts 0–3, create_view_labbelled_transactions.sql
 ├── powerbi/
 │   └── PaySim_fraud_dashboard.pbix
 ├── images/
